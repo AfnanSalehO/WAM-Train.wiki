@@ -1,0 +1,3 @@
+![Sing Up page](https://mrkzgulfup.com/uploads/16052798969491.png)
+
+An interface will appear. The user will be asked for the name and phone number and he will verify the phone number if it is numbers, and if he enters a text, an exception will occur and a message will appear to him stating that the entry is wrong and that it consists of 10 numbers and will start from 05, and the last operation will ask him for the password and then he will  pressed on sing up
