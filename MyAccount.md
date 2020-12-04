@@ -1,0 +1,2 @@
+![](https://a.top4top.io/p_1799mk3oq1.jpeg)
+The user name and the secret code will appear to us, and he can through the update button to change the secret code or he can ignore the change and move to another page via the menu bar
